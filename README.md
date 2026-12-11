@@ -66,7 +66,9 @@ pip install -r requirements.txt
 jupyter notebook dbscan_bank_transaction.ipynb
 ```
 
-Or open it in Google Colab: `https://colab.research.google.com/github/gitonthecloud/bank-transactions-clustering/blob/main/dbscan_bank_transaction.ipynb`
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gitonthecloud/bank-transactions-clustering/blob/main/dbscan_bank_transaction.ipynb)
+
+
 
 ## Repository contents
 
