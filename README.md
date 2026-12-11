@@ -2,7 +2,7 @@
 
 Unsupervised clustering of bank transactions using PCA and DBSCAN, to find groups of similar transactions and surface unusual ones.
 
-**Notebook:** [`bank-transactions-clustering.ipynb`](dbscan_bank_transaction.ipynb) (renders directly on GitHub, with all outputs saved)
+**Notebook:** [`dbscan_bank_transaction.ipynb`](dbscan_bank_transaction.ipynb) (renders directly on GitHub, with all outputs saved)
 
 ## Summary
 
@@ -11,8 +11,8 @@ Unsupervised clustering of bank transactions using PCA and DBSCAN, to find group
 - **Result:**
 
     - There is a main population and a small high-login-attempts group, plus a few outliers.
-    - Age and balance exhibits a bimodality but no clean separation. Otherwise, age, balance, amount and duration show no cluster structure.
-    - There may be some trends in the high-login-attempts data. Apply Isolation Forest and compare its results with DBSCAN results.
+    - There is possibly two distinct groups based on age and balance but the separation is not clean. Amount and duration show no cluster structure.
+    - There may be some trends in the high-login-attempts data.
 
 ## Dataset
 
